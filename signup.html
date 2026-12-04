@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>멤버 회원가입 &amp; 로그인 | APEX GARAGE</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <h1 class="brand-title">APEX <span>GARAGE</span></h1>
+      <button type="button" class="menu-toggle-btn" id="menu-btn" aria-expanded="false" aria-controls="main-nav">
+        MENU
+      </button>
+      <nav id="main-nav" class="site-nav" aria-label="주요 메뉴">
+        <a href="index.html">HOME</a>
+        <a href="index.html#showcase">SHOWCASE</a>
+        <button type="button" class="creator-btn" id="creator-btn" aria-expanded="false" aria-controls="creator-panel">
+          제작자
+        </button>
+        <a href="signup.html" class="nav-cta">멤버 가입</a>
+      </nav>
+    </div>
+  </header>
+
+  <section id="creator-panel" class="creator-panel" aria-label="제작자 프로필">
+    <div class="creator-card">
+      <img class="creator-avatar" src="images/profile-creator.jpg" alt="그린 머스탱 GT 옆에 서 있는 제작자 이영호 프로필 사진">
+      <div class="creator-info">
+        <h2>CREATOR PROFILE</h2>
+        <p class="creator-meta">인공지능학과 · 2022111686 · 이영호</p>
+        <p class="creator-bio">
+          머스탱 GT 5.0 컨버터블과 스팅어 3.3T 주행 기록, 야간·해안 코스 스냅, 차량 관리 로그를 정리하고 멤버십 가입 기능을 연동했습니다.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <div class="container">
+      <section class="form-card">
+        <span class="kicker">MEMBERSHIP REGISTRATION</span>
+        <h2>멤버 회원가입</h2>
+        <p class="hero-desc">차량 로그 업데이트와 드라이브 모임 공지를 받으려면 아래 정보를 입력하세요.</p>
+
+        <form id="signup-form" novalidate>
+          <p>
+            <label for="userid">아이디 (영문 소문자와 숫자 4~12자)</label>
+            <input type="text" id="userid" maxlength="12" autocomplete="username">
+          </p>
+          <p>
+            <label for="name">이름</label>
+            <input type="text" id="name" maxlength="20" autocomplete="name">
+          </p>
+          <p>
+            <label for="email">이메일</label>
+            <input type="email" id="email" maxlength="100" autocomplete="email">
+          </p>
+          <p class="consent">
+            <input type="checkbox" id="consent">
+            <label for="consent">개인정보 수집·이용에 동의합니다. (수집 항목: 아이디, 이름, 이메일 / 보관 기간: 회원 탈퇴 시까지)</label>
+          </p>
+          <p>
+            <button type="submit" id="submit-btn" class="btn-primary">가입하기</button>
+          </p>
+          <p id="save-msg" class="msg" role="status" aria-live="polite"></p>
+        </form>
+
+        <p class="notice">비밀번호는 수집하지 않습니다. 테스트에는 가상의 정보를 입력하세요[cite: 24].</p>
+      </section>
+
+      <section class="form-card">
+        <span class="kicker">MEMBER LOGIN CHECK</span>
+        <h2>멤버 로그인 (가입 확인)</h2>
+        <p class="hero-desc">이미 등록된 아이디와 이메일이 스프레드시트에 있는지 확인합니다.</p>
+
+        <form id="login-form" novalidate>
+          <p>
+            <label for="login-userid">아이디</label>
+            <input type="text" id="login-userid" maxlength="12" autocomplete="username">
+          </p>
+          <p>
+            <label for="login-email">이메일</label>
+            <input type="email" id="login-email" maxlength="100" autocomplete="email">
+          </p>
+          <p>
+            <button type="submit" id="login-btn" class="btn-secondary">로그인 확인</button>
+          </p>
+          <p id="login-msg" class="msg" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <small>APEX GARAGE · <a href="index.html">홈으로 돌아가기</a></small>
+  </footer>
+
+  <script src="jquery.min.js"></script>
+  <script src="signup.js"></script>
+</body>
+</html>
