@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>APEX GARAGE | 7TH GEN V8 &amp; TWIN-TURBO LOG</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <h1 class="brand-title">APEX <span>GARAGE</span></h1>
+      <button type="button" class="menu-toggle-btn" id="menu-btn" aria-expanded="false" aria-controls="main-nav">
+        MENU
+      </button>
+      <nav id="main-nav" class="site-nav" aria-label="주요 메뉴">
+        <a href="#showcase">SHOWCASE</a>
+        <a href="#faq">FAQ</a>
+        <button type="button" class="creator-btn" id="creator-btn" aria-expanded="false" aria-controls="creator-panel">
+          제작자
+        </button>
+        <a href="signup.html" class="nav-cta">멤버 가입</a>
+      </nav>
+    </div>
+  </header>
+
+  <section id="creator-panel" class="creator-panel" aria-label="제작자 프로필">
+    <div class="creator-card">
+      <img class="creator-avatar" src="images/profile-creator.jpg" alt="그린 머스탱 GT 옆에 서 있는 제작자 이영호 프로필 사진">
+      <div class="creator-info">
+        <h2>CREATOR PROFILE</h2>
+        <p class="creator-meta">인공지능학과 · 2022111686 · 이영호</p>
+        <p class="creator-bio">
+          머스탱 GT 5.0 컨버터블과 스팅어 3.3T 주행 기록, 야간·해안 코스 스냅, 차량 관리 로그를 정리하고 멤버십 가입 기능을 연동했습니다.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <div id="drive-notice" class="notice-bar" role="status" aria-live="polite">
+    <div class="notice-inner">
+      <span>주말 해안·와인딩 드라이브 멤버 등록 진행 중 — 멤버 가입에서 소식 알림을 받아보세요.</span>
+      <button type="button" class="btn-secondary" id="hide-notice-btn">닫기</button>
+    </div>
+  </div>
+
+  <main>
+    <section class="hero-section">
+      <div class="container">
+        <div class="hero-layout">
+          <div>
+            <span class="kicker">OPEN-TOP V8 &amp; TWIN-TURBO ARCHIVE</span>
+            <h2 class="hero-title">BUILT FOR ROAD.<br>DRIVEN BY SOUND.</h2>
+            <p class="hero-desc">
+              그린 7세대 머스탱 GT 5.0 컨버터블과 화이트 스팅어 3.3T 세팅·주행 기록을 모은 개인 아카이브입니다. 해안 도로, 야간 대교, 서킷/콕핏 감성을 한곳에 담았습니다.
+            </p>
+            <div class="hero-actions">
+              <a class="btn-primary" href="signup.html">멤버 회원가입 하러 가기</a>
+              <a class="btn-secondary" href="#showcase">차량 슬라이드 보기</a>
+              <button type="button" class="btn-secondary" id="show-notice-btn">공지 다시 보기</button>
+            </div>
+            <div class="spec-strip">
+              <div class="spec-box">
+                <span class="spec-label">MAIN MACHINE</span>
+                <span class="spec-value">MUSTANG GT 5.0</span>
+              </div>
+              <div class="spec-box">
+                <span class="spec-label">BODY &amp; TONE</span>
+                <span class="spec-value">GREEN CONVERTIBLE</span>
+              </div>
+              <div class="spec-box">
+                <span class="spec-label">ARCHIVE</span>
+                <span class="spec-value">STINGER 3.3T LOG</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="reel-card">
+            <div class="reel-viewport">
+              <video id="hero-video" class="hero-video" autoplay muted loop playsinline poster="images/slide-02.jpg">
+                <source src="media/mustang-reel.mp4" type="video/mp4">
+                브라우저가 동영상을 지원하지 않습니다.
+              </video>
+            </div>
+            <div class="reel-footer">
+              <span>DRIVING REEL · AUTO LOOP</span>
+              <button type="button" class="btn-secondary" id="video-toggle-btn">일시정지</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="showcase" class="section-block">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2>VEHICLE SHOWCASE</h2>
+            <p>차체 라인과 앞모습이 온전히 보이도록 프레임을 맞춘 주행·관리 슬라이드입니다.</p>
+          </div>
+          <span class="slide-counter" id="slide-indicator">01 / 05</span>
+        </div>
+
+        <div class="showcase-frame" aria-live="polite">
+          <figure class="slide-item active">
+            <div class="slide-img-wrap pos-lower">
+              <img src="images/slide-01.jpg" alt="노을 지는 해안가 주차장에 세워진 오픈톱 그린 머스탱 GT 컨버터블">
+            </div>
+            <div class="slide-meta">
+              <figcaption class="slide-caption">01 · SUNSET COASTAL PARKING — 그린 머스탱 GT 컨버터블</figcaption>
+              <span class="slide-counter">01 / 05</span>
+            </div>
+          </figure>
+
+          <figure class="slide-item">
+            <div class="slide-img-wrap pos-lower">
+              <img src="images/slide-02.jpg" alt="야간 조명 아래 대교 옆에 주차된 오픈톱 그린 머스탱 GT 컨버터블">
+            </div>
+            <div class="slide-meta">
+              <figcaption class="slide-caption">02 · NIGHT BRIDGE RUN — 야간 대교 옆 오픈톱 측면</figcaption>
+              <span class="slide-counter">02 / 05</span>
+            </div>
+          </figure>
+
+          <figure class="slide-item">
+            <div class="slide-img-wrap pos-lower">
+              <img src="images/slide-03.jpg" alt="세차장 베이 안에 주차된 그레이 컬러 머스탱 GT 컨버터블">
+            </div>
+            <div class="slide-meta">
+              <figcaption class="slide-caption">03 · WASH BAY DETAILING — 세차 및 컨디션 관리</figcaption>
+              <span class="slide-counter">03 / 05</span>
+            </div>
+          </figure>
+
+          <figure class="slide-item">
+            <div class="slide-img-wrap pos-center">
+              <img src="images/slide-04.jpg" alt="디지털 계기판과 카본 스티어링 휠이 장착된 운전석 시점">
+            </div>
+            <div class="slide-meta">
+              <figcaption class="slide-caption">04 · COCKPIT &amp; WHEEL — 카본 휠과 계기판 뷰</figcaption>
+              <span class="slide-counter">04 / 05</span>
+            </div>
+          </figure>
+
+          <figure class="slide-item">
+            <div class="slide-img-wrap pos-lower">
+              <img src="images/slide-05.jpg" alt="해안 도로 옆에 세워진 카본 후드 장착 화이트 스팅어">
+            </div>
+            <div class="slide-meta">
+              <figcaption class="slide-caption">05 · STINGER 3.3T ARCHIVE — 카본 후드 세팅 기록</figcaption>
+              <span class="slide-counter">05 / 05</span>
+            </div>
+          </figure>
+        </div>
+
+        <div class="slider-toolbar">
+          <div class="thumb-row" role="group" aria-label="슬라이드 바로가기">
+            <button type="button" class="thumb-dot-btn active" data-index="0">01 해안 노을</button>
+            <button type="button" class="thumb-dot-btn" data-index="1">02 야간 대교</button>
+            <button type="button" class="thumb-dot-btn" data-index="2">03 세차 베이</button>
+            <button type="button" class="thumb-dot-btn" data-index="3">04 콕핏 뷰</button>
+            <button type="button" class="thumb-dot-btn" data-index="4">05 스팅어</button>
+          </div>
+          <div>
+            <button type="button" class="btn-secondary" id="prev-slide-btn">이전</button>
+            <button type="button" class="btn-secondary" id="next-slide-btn">다음</button>
+            <button type="button" class="btn-secondary" id="auto-slide-btn">자동전환 정지</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section-block">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2>FAQ</h2>
+            <p>궁금한 점을 눌러 답변을 펼치고 접을 수 있습니다.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-question">Q. 멤버 회원가입을 하면 어떤 내용을 받아보나요?</button>
+          <div class="faq-answer">주말 드라이브 코스 기록, 차량 관리 및 세팅 메모, 신규 사진·영상 업데이트 소식을 안내합니다.</div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-question">Q. 슬라이드 사진이 잘리지 않게 보려면 어떻게 하나요?</button>
+          <div class="faq-answer">하단 01~05 번호 버튼이나 이전/다음 버튼으로 원하는 컷을 바로 선택하거나 자동전환 정지 버튼을 누를 수 있습니다.</div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-question">Q. 가입 데이터는 어디에 저장되나요?</button>
+          <div class="faq-answer">아이디, 이름, 이메일, 동의 여부가 Google Apps Script 웹 앱을 통해 스프레드시트에 저장됩니다.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <div class="container">
+        <div class="join-banner">
+          <div>
+            <h2>MEMBER SIGN UP</h2>
+            <p>새 드라이브 로그와 투어 공지를 받아보려면 멤버로 등록하세요.</p>
+          </div>
+          <a class="btn-primary" href="signup.html">회원가입 페이지로 이동</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <small>APEX GARAGE · 인공지능학과 2022111686 이영호 · <a href="signup.html">멤버 회원가입</a></small>
+  </footer>
+
+  <script src="jquery.min.js"></script>
+  <script>
+    $(function () {
+      // 1. 제작자 프로필 펼침/접기
+      $('#creator-btn').on('click', function () {
+        var $panel = $('#creator-panel');
+        $panel.stop(true, true).slideToggle(250, function () {
+          $('#creator-btn').attr('aria-expanded', $panel.is(':visible') ? 'true' : 'false');
+        });
+      });
+
+      // 2. 공지 알림 나타남/사라짐
+      $('#drive-notice').fadeIn(200);
+      $('#hide-notice-btn').on('click', function () {
+        $('#drive-notice').stop(true, true).fadeOut(200);
+      });
+      $('#show-notice-btn').on('click', function () {
+        $('#drive-notice').stop(true, true).fadeIn(200);
+      });
+
+      // 3. 모바일 메뉴 전환
+      $('#menu-btn').on('click', function () {
+        var $nav = $('#main-nav');
+        $nav.stop(true, true).toggleClass('open');
+        $(this).attr('aria-expanded', $nav.hasClass('open') ? 'true' : 'false');
+      });
+
+      // 4. FAQ 펼침/접기
+      $('.faq-question').on('click', function () {
+        $(this).next('.faq-answer').stop(true, true).slideToggle(250);
+      });
+
+      // 5. 동영상 재생/일시정지
+      var videoEl = document.getElementById('hero-video');
+      var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      if (reduceMotion && videoEl) {
+        videoEl.pause();
+        $('#video-toggle-btn').text('재생');
+      }
+
+      $('#video-toggle-btn').on('click', function () {
+        if (!videoEl) return;
+        if (videoEl.paused) {
+          videoEl.play();
+          $(this).text('일시정지');
+        } else {
+          videoEl.pause();
+          $(this).text('재생');
+        }
+      });
+
+      // 6. 사진 자동 슬라이드 전환
+      var $slides = $('.slide-item');
+      var $dots = $('.thumb-dot-btn');
+      var totalSlides = $slides.length;
+      var currentIndex = 0;
+      var autoTimer = null;
+      var isAutoPlaying = !reduceMotion;
+
+      function padNum(n) {
+        return n < 10 ? '0' + n : String(n);
+      }
+
+      function showSlide(nextIndex) {
+        var target = (nextIndex + totalSlides) % totalSlides;
+        if (target === currentIndex) return;
+
+        $slides.eq(currentIndex).stop(true, true).fadeOut(200, function () {
+          $(this).removeClass('active');
+          $slides.eq(target).stop(true, true).fadeIn(250).addClass('active');
+        });
+        currentIndex = target;
+
+        var label = padNum(currentIndex + 1) + ' / ' + padNum(totalSlides);
+        $('#slide-indicator').text(label);
+        $dots.removeClass('active').eq(currentIndex).addClass('active');
+      }
+
+      function startAutoSlide() {
+        stopAutoSlide();
+        autoTimer = setInterval(function () {
+          showSlide(currentIndex + 1);
+        }, 4000);
+      }
+
+      function stopAutoSlide() {
+        if (autoTimer) {
+          clearInterval(autoTimer);
+          autoTimer = null;
+        }
+      }
+
+      if (isAutoPlaying) {
+        startAutoSlide();
+      } else {
+        $('#auto-slide-btn').text('자동전환 시작');
+      }
+
+      $('#next-slide-btn').on('click', function () {
+        showSlide(currentIndex + 1);
+      });
+
+      $('#prev-slide-btn').on('click', function () {
+        showSlide(currentIndex - 1);
+      });
+
+      $dots.on('click', function () {
+        var idx = parseInt($(this).attr('data-index'), 10);
+        showSlide(idx);
+      });
+
+      $('#auto-slide-btn').on('click', function () {
+        if (isAutoPlaying) {
+          stopAutoSlide();
+          isAutoPlaying = false;
+          $(this).text('자동전환 시작');
+        } else {
+          isAutoPlaying = true;
+          startAutoSlide();
+          $(this).text('자동전환 정지');
+        }
+      });
+    });
+  </script>
+</body>
+</html>
